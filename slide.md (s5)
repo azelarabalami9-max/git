@@ -1,0 +1,14 @@
+# Technology Watch: Databases and MySQL
+
+- **Author:** Az El Arab Alami
+- **Session:** S5
+- **Prepared session:** S6 — Data Persistence and MySQL
+- **Public Google Slides link:** [Insert your Google Slides URL]
+
+## Technology Watch Summary
+
+- **Definition:** MySQL is a Relational Database Management System (RDBMS) that allows users to store, organize, and manage data in related tables.
+
+- **Problem solved:** MySQL provides persistent data storage for our Blog application, allowing articles, authors, and categories to remain available after the program stops.
+
+- **Three keywords:** RDBMS (MySQL) — SQL Language — Secure PDO Extension.
